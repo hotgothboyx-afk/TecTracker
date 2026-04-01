@@ -14,8 +14,8 @@ require_once __DIR__ . '/auth.php';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TEC Certification Tracker - PGCC</title>
-    <!-- Link to external stylesheet -->
-    <link rel="stylesheet" href="css/style.css">
+    <!-- Windows 2000 / MS Office 2000 Style Theme -->
+    <link rel="stylesheet" href="../css/style.css">
     <!-- Prevent caching for development -->
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 </head>
